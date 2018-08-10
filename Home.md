@@ -1,5 +1,5 @@
-L'application gestion de stock.
-Stock initial ? A quel date ?
-Entrée ? A quelle date ?
-Sortie ? A quelle date ?
-Stock final ? A quel date ?
+**L'application gestion de stock.**
+Stock initial ? A quel date ? <br>
+Entrée ? A quelle date ? <br>
+Sortie ? A quelle date ? <br>
+Stock final ? A quel date ? <br>
