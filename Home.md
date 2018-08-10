@@ -1,4 +1,4 @@
-**L'application gestion de stock.**
+**GESTION DE STOCK** <br>
 Stock initial ? A quel date ? <br>
 Entrée ? A quelle date ? <br>
 Sortie ? A quelle date ? <br>
